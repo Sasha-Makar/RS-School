@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css">
+    <style>
+      /* Робимо лінії однаковими та зливаємо подвійні рамки в одну */
+      table {
+        border-collapse: collapse;
+        width: 50%; /* Ширина таблиці (можна змінити) */
+      }
+
+      /* Додаємо рамку та відступи для заголовків (th) і звичайних комірок (td) */
+      th,
+      td {
+        border: 1px solid black; /* Товщина 1px, суцільна лінія, чорний колір */
+        padding: 8px; /* Внутрішній відступ, щоб текст не прилипав до ліній */
+        /* text-align: left;        Вирівнювання тексту по лівому краю */
+        text-align: center; /* Вирівнювання тексту по лівому краю */
+      }
+
+      /* Необов'язково: легкий фон для заголовків */
+      th {
+        background-color: #f2f2f2;
+      }
+
+      img {
+        width: 200px;
+        height: 200px;
+        margin-left: 30px;
+      }
+    </style>
+    <title>les_4__HTML/CSS Basics</title>
+  </head>
+  <body>
+    <section>
+      <p class="main-paragraph">Paragraph</p>
+      <p id="red">Paragraph</p>
+      <p id="red" style="color: blue;">Paragraph</p>
+      <p>Paragraph</p>
+      <p>Paragraph</p>
+    </section>
+
+    <main>
+      <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer">google</a>
+      <ol>
+        <li>point 1</li>
+        <li>point 2</li>
+        <li>point 3</li>
+      </ol>
+      <ul>
+        <li>point 1</li>
+        <li>point 2</li>
+        <li>point 3</li>
+      </ul>
+      <ul style="list-style-type: georgian">
+        <li>point 1</li>
+        <li>point 2</li>
+        <li>point 3</li>
+      </ul>
+      <br />
+      <br />
+      <hr />
+      <hr />
+      <hr />
+      <br />
+      <br />
+      <table border="1">
+        <tr>
+          <th>Score #1</th>
+          <th>Score #2</th>
+          <th>Score #3</th>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td>20</td>
+          <td>30</td>
+        </tr>
+        <tr>
+          <td>40</td>
+          <td>50</td>
+          <td>60</td>
+        </tr>
+        <tr>
+          <td>70</td>
+          <td>80</td>
+          <td>90</td>
+        </tr>
+      </table>
+      <br />
+      <br />
+      <hr />
+      <hr />
+      <hr />
+      <br />
+      <br />
+
+      <img src="https://pbs.twimg.com/profile_images/729441886130339842/ML_8Y8N4_400x400.jpg" />
+      <img src="image/the_rolling_scopes_school_logo.jfif" alt="logo Rolling Scopes" />
+      <br />
+      <br />
+      <hr />
+      <hr />
+      <hr />
+      <br />
+      <br />
+
+      <form action="">
+        <input type="text" />
+
+        <input type="button" value="Натисни мене" />
+
+        <button>submit</button>
+      </form>
+    </main>
+
+    <br />
+    <br />
+    <hr />
+    <hr />
+    <hr />
+
+
+
+    <div class="imageSpecial"></div>
+  </body>
+</html>
