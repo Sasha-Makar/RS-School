@@ -1,0 +1,14 @@
+{
+  "name": "my_test_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "aleks_makar",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1"
+  }
+}
