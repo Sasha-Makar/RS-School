@@ -1,0 +1,1 @@
+# Знакомство с Codewars и RS Algorithmic tasks
